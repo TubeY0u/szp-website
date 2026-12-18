@@ -7,14 +7,9 @@
       content="width=device-width, initial-scale=1.0, maximum-scale=1"
     />
     <title>Dr. Scharschuh, Zeißler & Partner – KRITIS-Schutz, Kliniknotfallmanagement & Sachverständige</title>
-    <meta name="description" content="Experten für KRITIS-Schutz, Kliniknotfallmanagement, Krankenhaus-Alarm- und Einsatzplanung (KAEP) und Sicherheitsmanagement. DGuSV-zertifizierte Fachgutachten und Sachverständige für Krankenhäuser und kritische Infrastrukturen." />
-    <meta name="keywords" content="KRITIS-Schutz, Kliniknotfallmanagement, KAEP, Krankenhaus-Alarm- und Einsatzplanung, Sachverständiger KRITIS, Sachverständiger Kliniknotfallmanagement, Fachgutachten, Gutachten kritische Infrastruktur, DGuSV Sachverständiger, Notfallmanagement Krankenhaus, Sicherheitsmanagement" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="description" content="Experten für KRITIS-Schutz, Kliniknotfallmanagement, Krankenhaus-Alarm- und Einsatzplanung (KAEP) und Sicherheitsmanagement sowie Business Continuity Management und AI Resilience. DGuSV-zertifizierte Fachgutachten und Sachverständige für Krankenhäuser und kritische Infrastrukturen." />
+    <meta name="keywords" content="KRITIS-Schutz, Kliniknotfallmanagement, Business Continuity Management, BCM, AI Resilience, KI-Notfallmanagement, Sachverständiger Schusswaffen und Munition, KAEP, Krankenhaus-Alarm- und Einsatzplanung, Sachverständiger KRITIS, Sachverständiger Kliniknotfallmanagement, Fachgutachten, Gutachten kritische Infrastruktur, DGuSV Sachverständiger, Notfallmanagement Krankenhaus, Sicherheitsmanagement" />
+    <link rel="stylesheet" href="assets/fonts/manrope.css" />
     <style>
       /* ─── TOKENS ─────────────────────────────────── */
       :root {
@@ -580,6 +575,40 @@
         line-height: 1.65;
       }
 
+
+      /* ─── BCM & AI RESILIENCE ───────────────────── */
+      .lead-strong {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--navy);
+        max-width: 760px;
+        line-height: 1.65;
+        margin: -1.4rem 0 2.2rem;
+      }
+      .callout {
+        background: var(--navy);
+        border-radius: 7px;
+        padding: 1.8rem 2rem;
+        margin-bottom: 1.6rem;
+      }
+      .callout-q {
+        color: #fff;
+        font-size: 1.15rem;
+        font-weight: 800;
+        line-height: 1.4;
+        margin-bottom: 0.6rem;
+      }
+      .callout p {
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 0.92rem;
+        line-height: 1.7;
+      }
+      .callout + .callout { background: var(--navy-mid); }
+      @media (max-width: 1100px) {
+        .nav-links { gap: 1.1rem; }
+        .nav-links a { font-size: 0.76rem; }
+      }
+
       /* ─── SACHVERSTÄNDIGE ────────────────────────── */
       .sv-split {
         display: grid;
@@ -898,6 +927,48 @@
         color: rgba(255, 255, 255, 0.6);
         line-height: 1.65;
       }
+      .tm-card { display: flex; flex-direction: column; }
+      .tm-body { flex: 1; display: flex; flex-direction: column; }
+      .tm-sv {
+        margin-top: 1.2rem;
+        padding-top: 1.1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .tm-sv-lbl {
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.45);
+        margin-bottom: 0.7rem;
+      }
+      .tm-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+      .tm-chip {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: #fff;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 999px;
+        padding: 0.3rem 0.75rem;
+      }
+      .tm-sv-note {
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.45);
+        line-height: 1.55;
+        margin-top: 0.8rem;
+      }
+      .tm-btn {
+        display: inline-block;
+        background: #fff;
+        color: var(--navy);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 11px 20px;
+        border-radius: 6px;
+      }
+      .tm-btn-wrap { margin-top: auto; padding-top: 1.2rem; }
+      .team-dekra { max-width: 900px; margin-top: 2.5rem; }
       .team-note {
         max-width: 900px;
         margin-top: 2rem;
@@ -1198,6 +1269,8 @@
         </a>
         <ul class="nav-links">
           <li><a href="#portfolio">Leistungen</a></li>
+          <li><a href="#bcm">BCM</a></li>
+          <li><a href="#ai-resilience">AI Resilience</a></li>
           <li><a href="#kritis">KRITIS</a></li>
           <li><a href="#team">Team</a></li>
           <li><a href="#partner">Partner</a></li>
@@ -1213,6 +1286,8 @@
     <!-- MOBILE MENU -->
     <div id="mob">
       <a href="#portfolio">Leistungen</a>
+      <a href="#bcm">BCM</a>
+      <a href="#ai-resilience">AI Resilience</a>
       <a href="#kritis">KRITIS</a>
       <a href="#team">Team</a>
       <a href="#partner">Partner</a>
@@ -1303,6 +1378,24 @@
           </div>
           <div class="port-card">
             <div class="port-circle">
+              <img src="assets/images/kritis-1.png" alt="Business Continuity Management" />
+            </div>
+            <div class="port-t"><a href="#bcm" style="color:inherit">Business Continuity Management</a></div>
+            <p class="port-p">
+              Geschäftsfortführung und Handlungsfähigkeit sichern, auch wenn digitale Prozesse oder technische Systeme ausfallen.
+            </p>
+          </div>
+          <div class="port-card">
+            <div class="port-circle">
+              <img src="assets/images/kritis-2.png" alt="AI Resilience" />
+            </div>
+            <div class="port-t"><a href="#ai-resilience" style="color:inherit">AI Resilience</a></div>
+            <p class="port-p">
+              Notfallmanagement für KI-Systeme und autonome KI-Agenten: Rückfallebenen, Kontrollmechanismen und Notabschaltung.
+            </p>
+          </div>
+          <div class="port-card">
+            <div class="port-circle">
               <img src="assets/images/hero-bg.jpg" alt="KRITIS" />
             </div>
             <div class="port-t">KRITIS-Schutz</div>
@@ -1327,9 +1420,9 @@
             </div>
             <div class="port-t">Fachgutachten</div>
             <p class="port-p">
-              Zertifizierte (DGuSV) Fach- und Gerichtsgutachten als
-              Sachverständiger für KRITIS- und Kliniknotfallmanagement sowie für
-              Arbeitssicherheits- und Sicherheitsmanagement.
+              Unabhängige, u. a. DGuSV-zertifizierte Fach- und Gerichtsgutachten
+              zu KRITIS-Schutz, Kliniknotfallmanagement, Arbeitssicherheits- und
+              Sicherheitsmanagement sowie zu Schusswaffen und Munition.
             </p>
           </div>
           <div class="port-card">
@@ -1418,59 +1511,106 @@
       </div>
     </section>
 
-    <!-- SACHVERSTÄNDIGE -->
-    <section class="sec sec-navy2">
+    <!-- BUSINESS CONTINUITY MANAGEMENT -->
+    <section id="bcm" class="sec sec-gray">
       <div class="wrap">
         <div class="rev">
-          <div class="lbl lbl-light">Expertise</div>
-          <h2 class="h2 h2-white">
-            Sachverständigentätigkeit &amp; Schulungen
-          </h2>
+          <div class="lbl">Resilienz</div>
+          <h2 class="h2">Business Continuity Management (BCM)</h2>
+          <p class="sub">Handlungsfähig bleiben, wenn Systeme ausfallen.</p>
+          <p class="lead-strong">
+            Wir unterstützen Unternehmen dabei, ihre Geschäftsfortführung und
+            Handlungsfähigkeit auch dann sicherzustellen, wenn wesentliche
+            digitale Prozesse oder technische Systeme nicht mehr zur Verfügung
+            stehen.
+          </p>
         </div>
-        <p class="sv-p rev" style="max-width: 640px; margin-bottom: 48px;">
-          Zertifizierte (DGuSV) Fach- und Gerichtsgutachten als
-          Sachverständiger für KRITIS- und Kliniknotfallmanagement sowie für
-          Arbeitssicherheits- und Sicherheitsmanagement.
-        </p>
-
-        <div class="dekra-box rev" style="display:flex; flex-wrap:wrap; gap: 32px; align-items: start;">
-          <div style="display:flex; flex-direction:column; align-items:flex-start; gap: 12px; flex: 0 0 auto;">
-            <img class="dekra-img" src="assets/images/dekra.png" alt="DEKRA" style="margin-bottom:0;" />
-            <div class="dekra-h" style="margin-bottom:0;">
-              Personenzertifizierung<br/><span style="font-weight: 400">(DEKRA)</span>
-            </div>
+        <div class="g2 rev">
+          <div class="lcard">
+            <div class="lcard-t">Aufbau von BCM-Systemen (BCMS)</div>
+            <p class="lcard-p">Entwicklung und Implementierung von Business-Continuity-Management-Systemen, zugeschnitten auf Ihre Organisation.</p>
           </div>
-          <div style="flex: 1; min-width: 220px;">
-            <p class="dekra-p">
-              Qualifizierte Schulungen für Notfallmanager in
-              KRITIS-Einrichtungen und Krankenhäusern in Zusammenarbeit mit der
-              DEKRA.
+          <div class="lcard">
+            <div class="lcard-t">Geschäftsfortführungspläne &amp; Notfallkonzepte</div>
+            <p class="lcard-p">Erstellung belastbarer Geschäftsfortführungspläne und Notfallkonzepte für den Ernstfall.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Kritische Prozesse &amp; Abhängigkeiten</div>
+            <p class="lcard-p">Identifikation und Bewertung kritischer Geschäftsprozesse und ihrer Abhängigkeiten.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Ersatzverfahren &amp; manuelle Rückfalllösungen</div>
+            <p class="lcard-p">Geschäftsfortführung bei Ausfall kritischer Systeme, Infrastrukturen oder digitaler Prozesse durch Ersatzverfahren und manuelle Rückfallebenen.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Handlungsfähig bei IT-Ausfall &amp; Cybervorfall</div>
+            <p class="lcard-p">Sicherstellung der betrieblichen Handlungsfähigkeit bei IT-Ausfällen, Cybervorfällen oder sonstigen Störungen.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Risikoanalysen, Übungen &amp; Wirksamkeitsprüfungen</div>
+            <p class="lcard-p">Regelmäßige Risikoanalysen, Notfallübungen und Prüfungen, ob Ihre Maßnahmen im Ernstfall greifen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI RESILIENCE -->
+    <section id="ai-resilience" class="sec sec-white">
+      <div class="wrap">
+        <div class="rev">
+          <div class="lbl">Neu · AI Resilience</div>
+          <h2 class="h2">AI Resilience: Resilienz und Notfallmanagement für KI-Systeme</h2>
+          <p class="sub" style="max-width: 760px">
+            Künstliche Intelligenz wird fester Bestandteil betrieblicher
+            Prozesse. Damit wächst die Abhängigkeit von KI-Systemen, KI-Agenten
+            und externen KI-Dienstleistern. Was passiert, wenn eine KI ausfällt,
+            falsche Ergebnisse liefert oder autonom Aktionen ausführt, die nicht
+            vorgesehen sind? Genau hier setzt unsere Beratung an.
+          </p>
+        </div>
+        <div class="rev">
+          <div class="callout">
+            <div class="callout-q">Nicht nur die KI muss funktionieren, auch der Betrieb muss funktionieren, wenn die KI ausfällt oder außer Kontrolle gerät.</div>
+          </div>
+          <div class="callout">
+            <div class="callout-q">Im Fokus: autonome KI-Agenten</div>
+            <p>
+              KI-Agenten greifen zunehmend eigenständig auf Systeme, Daten und
+              Anwendungen zu und führen Aktionen aus. Unternehmen müssen darauf
+              vorbereitet sein, dass KI-Systeme unerwartet handeln, ihre
+              vorgesehenen Grenzen überschreiten oder unerwünschte
+              Prozessabläufe auslösen. Wir helfen Ihnen, Kontrollmechanismen,
+              Eingriffsmöglichkeiten und Notabschaltungen zu planen und
+              organisatorisch zu verankern.
             </p>
-            <ul class="sv-list" style="margin-bottom: 1.5rem">
-              <li>Notfallmanager in KRITIS-Einrichtungen (DEKRA)</li>
-              <li>Notfallmanager im Krankenhaus (DEKRA)</li>
-            </ul>
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <a href="https://www.dekra-akademie.de/produkte/notfallmanager-in-kritis-einrichtungen-dekra-weiterbildung" class="btn-green" target="_blank">Notfallmanager in KRITIS-Einrichtungen (DEKRA)</a>
-              <a href="https://www.dekra-akademie.de/produkte/notfallmanager-im-krankenhaus-dekra-weiterbildung" class="btn-green" target="_blank">Notfallmanager im Krankenhaus (DEKRA)</a>
-            </div>
           </div>
         </div>
-
-        <!-- DGuSV Profil Banner -->
-        <div class="dgusv-banner rev">
-          <div class="dgusv-banner__left">
-            <div class="lbl lbl-light" style="margin-bottom: 12px;">DGuSV-Sachverständigenprofil</div>
-            <h3 style="font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 10px;">Lucas Zeißler – Geprüfter Sachverständiger</h3>
-            <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; max-width: 560px;">
-              DGuSV-zertifizierter Sachverständiger für <strong style="color:#fff;">KRITIS-Schutz</strong>, <strong style="color:#fff;">Kliniknotfallmanagement (KAEP)</strong> und <strong style="color:#fff;">Sicherheitsmanagement</strong>. Unabhängige Fachgutachten und sachverständige Stellungnahmen für Gerichte, Versicherungen, Kliniken und Unternehmen.
-            </p>
+        <div class="g2 rev">
+          <div class="lcard">
+            <div class="lcard-t">Abhängigkeiten &amp; Risiken analysieren</div>
+            <p class="lcard-p">Analyse, wie stark kritische Geschäftsprozesse von KI-Systemen abhängen, sowie Identifikation und Bewertung von Risiken durch KI-Ausfälle und Fehlfunktionen.</p>
           </div>
-          <a href="https://lucas-zeissler.dgusv.de/" target="_blank" rel="noopener" class="dgusv-banner__btn">
-            Sachverständigenprofil ansehen →
-          </a>
+          <div class="lcard">
+            <div class="lcard-t">KI-Notfallpläne &amp; Rückfallkonzepte</div>
+            <p class="lcard-p">Entwicklung von KI-Notfallplänen und Business-Continuity-Konzepten sowie Ersatz- und Rückfallkonzepten bei Ausfall von KI-Anwendungen.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Alternative Prozesse &amp; Anbieterwechsel</div>
+            <p class="lcard-p">Planung alternativer Prozesse und manueller Verfahren sowie Strategien für den Wechsel auf alternative KI-Systeme oder Anbieter.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Kontrolle autonomer KI-Agenten</div>
+            <p class="lcard-p">Maßnahmen zur Überwachung und Kontrolle autonomer KI-Agenten und Notfallverfahren bei unvorhergesehenen oder unerwünschten autonomen Aktionen.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Kill-Switch &amp; Eskalationswege</div>
+            <p class="lcard-p">Notabschaltungen, Unterbrechungs- und Isolationsmechanismen für KI-Systeme sowie klare Verantwortlichkeiten und Eskalationswege bei KI-Störungen.</p>
+          </div>
+          <div class="lcard">
+            <div class="lcard-t">Wiederanlauf, Übungen &amp; Simulationen</div>
+            <p class="lcard-p">Wiederanlauf-, Wiederherstellungs- und Rücksetzkonzepte sowie KI-Notfallübungen und Simulationen.</p>
+          </div>
         </div>
-
       </div>
     </section>
 
@@ -1561,9 +1701,10 @@
       <div class="wrap">
         <div class="rev">
           <div class="lbl lbl-light">Über uns</div>
-          <h2 class="h2 h2-white">Das Team</h2>
+          <h2 class="h2 h2-white">Team &amp; Sachverständige</h2>
           <p class="sub sub-white">
-            Expertise und Erfahrung für Ihre Sicherheit.
+            Unabhängige Fach- und Gerichtsgutachten, Beratung und Schulungen
+            aus einer Hand.
           </p>
         </div>
         <div class="team-g rev">
@@ -1583,6 +1724,15 @@
                 Programm- und Projektmanagement. Stabsoffizier der Bundeswehr,
                 Experte für Notfall- &amp; Krisenmanagement.
               </p>
+              <div class="tm-sv">
+                <div class="tm-sv-lbl">Sachverständiger für</div>
+                <div class="tm-chips">
+                  <span class="tm-chip">KRITIS-Schutz</span>
+                  <span class="tm-chip">Schusswaffen &amp; Munition</span>
+                  <span class="tm-chip">Wiedergeladene Munition</span>
+                </div>
+                <p class="tm-sv-note">Kliniknotfallmanagement (KAEP) deckt bei uns Lucas Zeißler ab.</p>
+              </div>
             </div>
           </div>
           <div class="tm-card">
@@ -1601,6 +1751,40 @@
                 Fachkraft für Arbeitssicherheit, zertifizierter Gutachter,
                 DAKPE-Mitglied und HSE-Experte.
               </p>
+              <div class="tm-sv">
+                <div class="tm-sv-lbl">DGuSV-zertifizierter Sachverständiger für</div>
+                <div class="tm-chips">
+                  <span class="tm-chip">KRITIS-Schutz</span>
+                  <span class="tm-chip">Kliniknotfallmanagement (KAEP)</span>
+                  <span class="tm-chip">Sicherheitsmanagement</span>
+                </div>
+              </div>
+              <div class="tm-btn-wrap">
+                <a href="https://lucas-zeissler.dgusv.de/" target="_blank" rel="noopener" class="tm-btn">DGuSV-Profil ansehen →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dekra-box team-dekra rev" style="display:flex; flex-wrap:wrap; gap: 32px; align-items: start;">
+          <div style="display:flex; flex-direction:column; align-items:flex-start; gap: 12px; flex: 0 0 auto;">
+            <img class="dekra-img" src="assets/images/dekra.png" alt="DEKRA" style="margin-bottom:0;" />
+            <div class="dekra-h" style="margin-bottom:0;">
+              Personenzertifizierung<br/><span style="font-weight: 400">(DEKRA)</span>
+            </div>
+          </div>
+          <div style="flex: 1; min-width: 220px;">
+            <p class="dekra-p">
+              Qualifizierte Schulungen für Notfallmanager in
+              KRITIS-Einrichtungen und Krankenhäusern in Zusammenarbeit mit der
+              DEKRA.
+            </p>
+            <ul class="sv-list" style="margin-bottom: 1.5rem">
+              <li>Notfallmanager in KRITIS-Einrichtungen (DEKRA)</li>
+              <li>Notfallmanager im Krankenhaus (DEKRA)</li>
+            </ul>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="https://www.dekra-akademie.de/produkte/notfallmanager-in-kritis-einrichtungen-dekra-weiterbildung" class="btn-green" target="_blank">Notfallmanager in KRITIS-Einrichtungen (DEKRA)</a>
+              <a href="https://www.dekra-akademie.de/produkte/notfallmanager-im-krankenhaus-dekra-weiterbildung" class="btn-green" target="_blank">Notfallmanager im Krankenhaus (DEKRA)</a>
             </div>
           </div>
         </div>
@@ -1650,23 +1834,23 @@
     <!-- PUBLIKATION -->
     <section class="sec sec-gray">
       <div class="wrap rev">
-        <div class="lbl">Neue Publikation</div>
+        <div class="lbl">Neu erschienen</div>
         <h2 class="h2">Unser Fachbuch</h2>
         <div class="buch-layout">
           <img
-            src="https://images.thalia.media/07/-/383f4e62dac74548808b777a3287cad8/kritis-im-fokus-taschenbuch-lucas-zeissler.jpeg"
+            src="assets/images/buch-cover.jpg"
             alt="Buchcover: KRITIS im Fokus"
             class="buch-cover"
             loading="lazy"
           />
           <div>
-            <span class="buch-badge">Vorbestellung · Erscheint 31.12.2026</span>
+            <span class="buch-badge" style="background:#dcfce7;color:#166534;">Jetzt erhältlich!</span>
             <h3 style="font-size: 1.9rem; font-weight: 800; color: var(--navy); line-height: 1.15; margin-bottom: 10px;">KRITIS im Fokus</h3>
-            <p style="font-size: 1rem; color: var(--tx-soft); margin-bottom: 4px; font-weight: 600;">Handlungsempfehlungen für Betreiber Kritischer Infrastrukturen</p>
+            <p style="font-size: 1rem; color: var(--tx-soft); margin-bottom: 4px; font-weight: 600;">Ein Praxisleitfaden für Resilienz, Notfallvorsorge und Krisenmanagement</p>
             <div class="buch-meta">
               <div class="buch-meta-item"><strong>Autoren</strong>Lucas Zeißler &amp; Dr. Tom Scharschuh</div>
               <div class="buch-meta-item"><strong>Verlag</strong>Kohlhammer</div>
-              <div class="buch-meta-item"><strong>Umfang</strong>200 Seiten</div>
+              <div class="buch-meta-item"><strong>Umfang</strong>232 Seiten</div>
               <div class="buch-meta-item"><strong>Preis</strong>39,00 €</div>
               <div class="buch-meta-item"><strong>ISBN</strong>978-3-17-047781-0</div>
             </div>
@@ -1676,7 +1860,7 @@
               rel="noopener"
               class="buch-btn"
             >
-              Jetzt vorbestellen bei Thalia →
+              Jetzt bestellen bei Thalia →
             </a>
           </div>
         </div>
@@ -1852,6 +2036,30 @@
             </button>
             <div class="faq-a">
               Lucas Zeißler ist DGuSV-zertifizierter Sachverständiger für KRITIS-Schutz und Kliniknotfallmanagement (KAEP) sowie Arbeitssicherheits- und Sicherheitsmanagement. Er erstellt unabhängige Fachgutachten und sachverständige Stellungnahmen für Gerichte, Versicherungen, Kliniken und Unternehmen. Sein vollständiges Profil ist unter <a href="https://lucas-zeissler.dgusv.de/" target="_blank" rel="noopener">lucas-zeissler.dgusv.de</a> abrufbar.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">
+              <span class="faq-ico">+</span>Welche Fachgebiete deckt der Sachverständige Dr. Tom Scharschuh ab?
+            </button>
+            <div class="faq-a">
+              Dr. Tom Scharschuh ist Sachverständiger für KRITIS-Schutz sowie für Schusswaffen, Munition und wiedergeladene Munition. Das Kliniknotfallmanagement (KAEP) gehört nicht zu seinem Tätigkeitsbereich, hierfür ist Lucas Zeißler Ihr Ansprechpartner.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">
+              <span class="faq-ico">+</span>Was ist Business Continuity Management (BCM)?
+            </button>
+            <div class="faq-a">
+              BCM sorgt dafür, dass ein Unternehmen auch bei Störungen handlungsfähig bleibt. Dazu gehören die Analyse kritischer Prozesse und Abhängigkeiten, Geschäftsfortführungspläne, Ersatzverfahren und manuelle Rückfalllösungen sowie regelmäßige Übungen. So bleibt der Betrieb arbeitsfähig, auch wenn IT-Systeme oder digitale Prozesse ausfallen.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">
+              <span class="faq-ico">+</span>Was bedeutet AI Resilience?
+            </button>
+            <div class="faq-a">
+              AI Resilience beschreibt die Fähigkeit eines Unternehmens, den Betrieb aufrechtzuerhalten, wenn KI-Systeme ausfallen, fehlerhafte Ergebnisse liefern oder autonome KI-Agenten unerwünschte Aktionen ausführen. Wir entwickeln dafür Notfallpläne, Rückfallkonzepte, Kontrollmechanismen und Notabschaltungen (Kill-Switch) und üben den Ernstfall mit Ihnen.
             </div>
           </div>
         </div>
